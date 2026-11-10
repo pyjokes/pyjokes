@@ -33,7 +33,7 @@ def create_argparser():
             "pl",
             "cs",
             "ru",
-            "se",
+            "sv",
             "tr",
         ],
         default="en",
