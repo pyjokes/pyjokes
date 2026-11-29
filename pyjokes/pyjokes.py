@@ -15,8 +15,8 @@ from .jokes_pl import jokes_pl
 from .jokes_ru import jokes_ru
 from .jokes_sv import jokes_sv
 from .jokes_tr import jokes_tr
+from .jokes_vi import jokes_vi
 from .exc import LanguageNotFoundError, CategoryNotFoundError
-
 
 all_jokes = {
     "cs": jokes_cs,
@@ -33,11 +33,12 @@ all_jokes = {
     "ru": jokes_ru,
     "sv": jokes_sv,
     "tr": jokes_tr,
+    "vi": jokes_vi,
 }
 
 
 LANGUAGES = Literal[
-    "cs", "de", "en", "es", "eu", "fr", "gl", "hu", "it", "lt", "pl", "ru", "sv", "tr"
+    "cs", "de", "en", "es", "eu", "fr", "gl", "hu", "it", "lt", "pl", "ru", "sv", "tr", "vi"
 ]
 CATEGORIES = Literal["neutral", "chuck", "all"]
 
