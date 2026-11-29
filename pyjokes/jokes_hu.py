@@ -23,7 +23,7 @@ neutral = [
     "- Hogy hívják az orosz számítógép hálózatot?\n\t- Nyetwork.",
     "- Hogy hívják a templomok közti hálózatot?\n\t- Paplan.",
     "- Hol terem a CD ROM?\n\t- Diszkréten.",
-    "- Mit csinál az internetező rab a börtönben?\n\t- Letölti a büntetését!"
+    "- Mit csinál az internetező rab a börtönben?\n\t- Letölti a büntetését!",
 ]
 
 chuck = [
